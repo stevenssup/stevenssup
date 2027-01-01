@@ -1,9 +1,21 @@
 # stevenssup
 
-I build **[Just Say It](https://github.com/stevenssup/JustSayIt)**, an Android keyboard for English and Chinese dictation, voice editing and translation.
+I build native voice-input tools for **macOS** and **Android**.
 
-[**Download Just Say It for Android**](https://github.com/stevenssup/JustSayIt/releases/latest) · [Screenshots and setup](https://github.com/stevenssup/JustSayIt#readme)
+## Projects
 
-我是 stevenssup，开发了 [Just Say It 安卓语音键盘](https://github.com/stevenssup/JustSayIt)。支持中英文混合听写、语音编辑、润色和翻译。
+- **[ASR Studio](https://github.com/stevenssup/ASR-Studio)** *(macOS · Apple Silicon)* — Native SwiftUI speech-to-text, global voice dictation, open-weight local MLX ASR & local LLM polish, and BYOK cloud providers.  
+  [**Download for macOS**](https://github.com/stevenssup/ASR-Studio/releases/latest) · [Documentation](https://github.com/stevenssup/ASR-Studio#readme)
 
-[**下载最新安装包**](https://github.com/stevenssup/JustSayIt/releases/latest) · [查看截图和安装说明](https://github.com/stevenssup/JustSayIt#中文)
+- **[Google Rambler](https://github.com/stevenssup/Google-Rambler)** *(Android)* — English and Chinese voice keyboard with mixed-language dictation, voice editing, translation, and on-device ASR & polish.  
+  [**Download for Android**](https://github.com/stevenssup/Google-Rambler/releases/latest) · [Documentation](https://github.com/stevenssup/Google-Rambler#readme)
+
+---
+
+我是 stevenssup，专注打造 **macOS** 与 **Android** 语音输入工具：
+
+- **[ASR Studio](https://github.com/stevenssup/ASR-Studio)**（macOS）— 面向 Apple Silicon 的原生语音听写与音视频转写工具，支持本地 MLX 模型、本地润色与自带云端 API。  
+  [**下载 macOS 版**](https://github.com/stevenssup/ASR-Studio/releases/latest)
+
+- **[Google Rambler](https://github.com/stevenssup/Google-Rambler)**（Android）— 支持中英文混合听写、语音编辑、润色与翻译的安卓语音键盘，支持本地离线识别与润色。  
+  [**下载 Android 版**](https://github.com/stevenssup/Google-Rambler/releases/latest)
